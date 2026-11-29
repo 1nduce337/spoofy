@@ -11,6 +11,7 @@ Play time: about 10–15 minutes.
 - **Locally:** double-click `index.html`. No server, no install, no build step.
 - **GitHub Pages:** push these files to a repo, then go to Settings → Pages and deploy from the branch root.
 - **Netlify / itch.io:** upload the folder (or a zip of it) as a static HTML site. `index.html` is the entry point.
+- **Retiehe (热铁盒) Host:** deploys automatically. See *Deploying to Retiehe* below.
 - **Offline:** everything works offline. Google Fonts are optional; without internet the game falls back to Georgia/Times.
 
 ## Files
@@ -21,6 +22,9 @@ Play time: about 10–15 minutes.
 | `style.css` | 1870s newspaper look (CSS-only paper texture, columns, blackletter masthead), responsive layout, print styles |
 | `data.js` | **All historical content**: rounds, story cards, "What Actually Happened" text, perspectives, quotes, ending, and sources |
 | `game.js` | Game logic: screens, choosing stories, and meter math. You shouldn't need to touch it to revise the history |
+| `citations.html` | Works Cited page (Chicago style), built from `citations` in `data.js` and linked from the title and final screens |
+| `rth-host.json` | Retiehe deploy settings: which site to upload to (`site`) and which folder (`outdir`) |
+| `.github/workflows/deploy.yml` | GitHub Action that deploys to Retiehe on every push |
 
 ## Editing the history (`data.js`)
 
@@ -57,7 +61,21 @@ rounds: [
 ]
 ```
 
-Also in `data.js`: `intro` (title screen, meter help, glossary), `epilogue` (the July 1877 Great Railroad Strike), `ending` (thesis, causation, complexity, could/couldn't change, timeline, discussion questions), `sources`, and `profiles` (the end-of-game editor types).
+Also in `data.js`: `intro` (title screen, meter help, glossary), `epilogue` (the July 1877 Great Railroad Strike), `ending` (thesis, causation, complexity, could/couldn't change, timeline, discussion questions), `citations` (the Works Cited page; each entry has `cite`, `use`, and an optional `url`), and `profiles` (the end-of-game editor types).
+
+## Deploying to Retiehe
+
+This follows Retiehe's auto-deploy guide (docs.retiehe.com/host/auto-deploy.html). The two files below are the ones Retiehe's setup tool (`deno -Ar https://host.retiehe.com/cli init`) generates:
+
+- `.github/workflows/deploy.yml` runs Retiehe's `rthsoftware/host-auto-deploy` action on **every push to any branch**.
+- `rth-host.json` tells it to upload the repo root (`"outdir": "."`) to the site `samuelorock.xyz`. Files and folders starting with a dot (like `.github`) are not uploaded.
+- The action needs a repository secret named `RTH_API_KEY` (Settings → Secrets and variables → Actions) containing your Retiehe API key.
+
+To deploy by hand from your own computer instead (requires Deno 2.8+ and `RTH_API_KEY` set in your environment or a `.env` file that you do **not** commit):
+
+```bash
+deno -Ar https://host.retiehe.com/cli deploy
+```
 
 ## How the meters work (`game.js` → `RULES`)
 

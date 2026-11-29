@@ -306,3 +306,18 @@ h1:focus, h2:focus, h3:focus { outline: none; }
 @media (prefers-reduced-motion: reduce) {
   * { animation: none !important; transition: none !important; }
 }
+
+/* ---------- Links & citations page ---------- */
+a { color: var(--accent); text-underline-offset: 2px; }
+a:hover { color: var(--ink); }
+a.btn { display: inline-block; text-decoration: none; }
+a.btn.primary { color: var(--paper); }
+.center { text-align: center; }
+.cite-intro { max-width: 820px; margin: 0 auto 8px; font-size: 17px; }
+.cite-list { max-width: 860px; margin: 0 auto; padding-left: 2.2em; }
+.cite-list li { margin-bottom: 12px; padding-left: 4px; }
+.cite { margin: 0; padding-left: 1.6em; text-indent: -1.6em; overflow-wrap: anywhere; } /* hanging indent */
+.cite a { font-size: 14px; }
+.cite-use { margin: 2px 0 0 1.6em; font-size: 14px; color: var(--ink-soft); }
+.cite-use span { font-variant: small-caps; letter-spacing: .05em; }
+@media print { .cite a::after { content: ""; } }

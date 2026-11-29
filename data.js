@@ -847,29 +847,112 @@ window.GAME_DATA = {
   },
 
   /* ------------------------------------------------------------------ */
-  sources: {
-    primary: [
-      "*Slaughter-House Cases*, 83 U.S. 36 (1873).",
-      "Ulysses S. Grant, Fifth Annual Message to Congress, December 1, 1873. The American Presidency Project, UC Santa Barbara.",
-      "Frederick Douglass, *Life and Times of Frederick Douglass* (1881).",
-      "Philip H. Sheridan to William W. Belknap, telegram, January 1875, as reprinted in contemporary newspapers (Chronicling America, Library of Congress).",
-      "Civil Rights Act of 1875, 18 Stat. 335.",
-      "Edwards Pierrepont to Adelbert Ames, September 1875 (quoting President Grant).",
-      "Frederick Douglass, address to the Republican National Convention, Cincinnati, June 14, 1876. Frederick Douglass Papers Project.",
-      "*United States v. Cruikshank*, 92 U.S. 542 (1876).",
-      "Rutherford B. Hayes, Inaugural Address, March 5, 1877. The American Presidency Project.",
-      "Rutherford B. Hayes, diary, August 5, 1877. Rutherford B. Hayes Presidential Library & Museums.",
-      "Henry George, *Progress and Poverty* (1879)."
-    ],
-    secondary: [
-      "Eric Foner, *Reconstruction: America’s Unfinished Revolution, 1863–1877* (1988).",
-      "Heather Cox Richardson, *The Death of Reconstruction: Race, Labor, and Politics in the Post–Civil War North, 1865–1901* (2001).",
-      "C. Vann Woodward, *Reunion and Reaction: The Compromise of 1877 and the End of Reconstruction* (1951).",
-      "Allan Peskin, “Was There a Compromise of 1877?” *Journal of American History* 60 (1973).",
-      "Charles Lane, *The Day Freedom Died: The Colfax Massacre, the Supreme Court, and the Betrayal of Reconstruction* (2008).",
-      "Nicholas Lemann, *Redemption: The Last Battle of the Civil War* (2006).",
-      "Richard White, *The Republic for Which It Stands: The United States during Reconstruction and the Gilded Age, 1865–1896* (2017).",
-      "Office of the Comptroller of the Currency, “Freedman’s Savings Bank” (history page), occ.gov."
+  /* CITATIONS — shown on citations.html and summarized on the final screen.
+     Style: Chicago Manual of Style (bibliography form), the usual style for
+     history papers. Each item:
+       cite  full bibliography entry (*italics* allowed)
+       use   where/how the game uses it
+       url   optional link to a free online copy (shown as a link)
+     Sections marked onFinalScreen also appear on the game's final screen. */
+  citations: {
+    title: "Works Cited",
+    intro: "Every story, date, and quotation in *Front Page, 1873–1877* comes from the sources below. Quotations are short excerpts from public-domain documents; an ellipsis (…) marks words left out. The newspaper (*The Northern Ledger*), its editor, and the meters are fictional game devices. Citations follow the *Chicago Manual of Style* bibliography format.",
+    sections: [
+      {
+        heading: "Primary Sources Quoted in the Game",
+        onFinalScreen: true,
+        items: [
+          {
+            cite: "Douglass, Frederick. *Life and Times of Frederick Douglass.* Hartford, CT: Park Publishing Co., 1881.",
+            use: "Edition 3 (“married to a corpse,” on the Freedman’s Savings Bank)."
+          },
+          {
+            cite: "Douglass, Frederick. “Looking the Republican Party Squarely in the Face: An Address Delivered in Cincinnati, Ohio, on June 14, 1876.” Frederick Douglass Papers Project, digital edition.",
+            use: "Edition 7 (“What does it all amount to…”).",
+            url: "https://frederickdouglasspapersproject.com/s/digitaledition/item/17976"
+          },
+          {
+            cite: "George, Henry. *Progress and Poverty.* San Francisco: Wm. M. Hinton & Co., 1879.",
+            use: "Final screen (“This association of poverty with progress…”)."
+          },
+          {
+            cite: "Grant, Ulysses S. “Fifth Annual Message,” December 1, 1873. The American Presidency Project, edited by Gerhard Peters and John T. Woolley.",
+            use: "Edition 2 (revenues fell “owing to the general panic”).",
+            url: "https://www.presidency.ucsb.edu/documents/fifth-annual-message-3"
+          },
+          {
+            cite: "Hayes, Rutherford B. Diary entry, August 5, 1877. In *Diary and Letters of Rutherford Birchard Hayes*, edited by Charles Richard Williams. Vol. 3. Columbus: Ohio State Archaeological and Historical Society, 1924.",
+            use: "Epilogue (“The strikes have been put down by force…”)."
+          },
+          {
+            cite: "Hayes, Rutherford B. “Inaugural Address,” March 5, 1877. The American Presidency Project, edited by Gerhard Peters and John T. Woolley.",
+            use: "Edition 8 (“he serves his party best who serves the country best”).",
+            url: "https://www.presidency.ucsb.edu/documents/inaugural-address-38"
+          },
+          {
+            cite: "Pierrepont, Edwards, to Adelbert Ames, September 14, 1875 (quoting President Ulysses S. Grant). Quoted in Eric Foner, *Reconstruction: America’s Unfinished Revolution, 1863–1877*. New York: Harper & Row, 1988.",
+            use: "Edition 6 (“The whole public are tired out…”)."
+          },
+          {
+            cite: "Sheridan, Philip H., to William W. Belknap, telegram, January 1875. Reprinted in newspapers nationwide, January 1875. Chronicling America: Historic American Newspapers, Library of Congress.",
+            use: "Edition 4 (“If Congress would pass a bill declaring them banditti…”).",
+            url: "https://chroniclingamerica.loc.gov/"
+          },
+          {
+            cite: "*Slaughter-House Cases*, 83 U.S. 36 (1873).",
+            use: "Edition 1 (Justice Miller on national vs. state citizenship)."
+          },
+          {
+            cite: "*United States v. Cruikshank*, 92 U.S. 542 (1876).",
+            use: "Edition 7 (Chief Justice Waite: the amendment “adds nothing to the rights of one citizen as against another”)."
+          },
+          {
+            cite: "U.S. Congress. An Act to Protect All Citizens in Their Civil and Legal Rights (Civil Rights Act of 1875). Ch. 114, 18 Stat. 335 (1875).",
+            use: "Edition 5 (text of Section 1)."
+          }
+        ]
+      },
+      {
+        heading: "Other Primary Sources Referenced",
+        items: [
+          { cite: "Coinage Act of 1873. Ch. 131, 17 Stat. 424 (1873).", use: "Edition 1 story card." },
+          { cite: "Enforcement Act of 1870. Ch. 114, 16 Stat. 140 (1870).", use: "Edition 1; glossary." },
+          { cite: "Specie Payment Resumption Act. Ch. 15, 18 Stat. 296 (1875).", use: "Edition 4 story card." },
+          { cite: "*United States v. Reese*, 92 U.S. 214 (1876).", use: "Edition 7, “What Actually Happened.”" },
+          { cite: "*Civil Rights Cases*, 109 U.S. 3 (1883).", use: "Edition 5, “What Actually Happened.”" },
+          { cite: "Pike, James S. *The Prostrate State: South Carolina under Negro Government.* New York: D. Appleton and Company, 1874.", use: "Edition 3 story card, cited as an example of Northern press bias. Not quoted." }
+        ]
+      },
+      {
+        heading: "Secondary Sources",
+        onFinalScreen: true,
+        items: [
+          { cite: "Foner, Eric. *Reconstruction: America’s Unfinished Revolution, 1863–1877.* New York: Harper & Row, 1988.", use: "Overall narrative; causation and complexity argument; Mississippi 1875." },
+          { cite: "Lane, Charles. *The Day Freedom Died: The Colfax Massacre, the Supreme Court, and the Betrayal of Reconstruction.* New York: Henry Holt, 2008.", use: "Colfax Massacre and *Cruikshank*." },
+          { cite: "Lemann, Nicholas. *Redemption: The Last Battle of the Civil War.* New York: Farrar, Straus and Giroux, 2006.", use: "White League, Vicksburg, and the Mississippi Plan." },
+          { cite: "Peskin, Allan. “Was There a Compromise of 1877?” *Journal of American History* 60, no. 1 (1973).", use: "Historians’ debate over the Compromise of 1877." },
+          { cite: "Richardson, Heather Cox. *The Death of Reconstruction: Race, Labor, and Politics in the Post–Civil War North, 1865–1901.* Cambridge, MA: Harvard University Press, 2001.", use: "Argument linking Northern views of Black Southerners and striking workers." },
+          { cite: "White, Richard. *The Republic for Which It Stands: The United States during Reconstruction and the Gilded Age, 1865–1896.* New York: Oxford University Press, 2017.", use: "Panic of 1873, Long Depression, and the Great Railroad Strike." },
+          { cite: "Woodward, C. Vann. *Reunion and Reaction: The Compromise of 1877 and the End of Reconstruction.* Boston: Little, Brown, 1951.", use: "The Compromise of 1877." }
+        ]
+      },
+      {
+        heading: "Online Reference Sources",
+        items: [
+          { cite: "Federal Reserve Bank of New York. “Crisis Chronicles: The Long Depression and the Panic of 1873.” *Liberty Street Economics*, February 2016.", use: "Panic of 1873 and the Long Depression.", url: "https://libertystreeteconomics.newyorkfed.org/2016/02/crisis-chronicles-the-long-depression-and-the-panic-of-1873/" },
+          { cite: "Office of the Comptroller of the Currency. “Freedman’s Savings Bank.” OCC history.", use: "Freedman’s Bank depositors and losses.", url: "https://occ.gov/about/what-we-do/history/freedman-savings-bank.html" },
+          { cite: "U.S. Department of the Treasury. “Freedman’s Bank Demise.”", use: "Freedman’s Bank closing; Douglass’s role.", url: "https://home.treasury.gov/about/history/freedmans-bank-building/freedmans-bank-demise" },
+          { cite: "Teaching American History. “United States v. Cruikshank.”", use: "Text of the *Cruikshank* opinion.", url: "https://teachingamericanhistory.org/document/united-states-v-cruikshank/" },
+          { cite: "Teaching American History. “Annual Message to Congress (1873).”", use: "Text of Grant’s 1873 message.", url: "https://teachingamericanhistory.org/document/state-of-the-union-address-75/" },
+          { cite: "Lawfare. “American Troops at the Polls: A History.”", use: "Grant administration’s refusal to send troops to Mississippi, 1875.", url: "https://www.lawfaremedia.org/article/american-troops-at-the-polls--a-history" }
+        ]
+      },
+      {
+        heading: "Fonts",
+        items: [
+          { cite: "Old Standard TT, Playfair Display, and UnifrakturMaguntia typefaces. Google Fonts. SIL Open Font License.", use: "Newspaper typography (optional; the game falls back to Georgia when offline).", url: "https://fonts.google.com/" }
+        ]
+      }
     ]
   },
 

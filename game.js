@@ -120,7 +120,7 @@
       '<details class="glossary"><summary>Key terms (open before you play)</summary><dl>' +
       I.glossary.map(function (g) { return '<dt>' + esc(g.term) + '</dt><dd>' + fmt(g.text) + '</dd>'; }).join("") +
       '</dl></details>' +
-      '<p class="disclaimer">' + fmt(I.disclaimer) + '</p>' +
+      '<p class="disclaimer">' + fmt(I.disclaimer) + ' <a href="citations.html">See the full list of sources.</a></p>' +
       '<div class="actions"><button class="btn primary" id="start">Take the Editor’s Chair</button></div>' +
       '</section></article>';
     show(html);
@@ -451,9 +451,11 @@
 
       '<h3 class="section-rule">Sources</h3>' +
       '<div class="two-up sources-list">' +
-      '<div><h4>Primary sources quoted</h4>' + list(D.sources.primary) + '</div>' +
-      '<div><h4>Secondary sources</h4>' + list(D.sources.secondary) + '</div>' +
+      D.citations.sections.filter(function (sec) { return sec.onFinalScreen; }).map(function (sec) {
+        return '<div><h4>' + esc(sec.heading) + '</h4>' + list(sec.items.map(function (it) { return it.cite; })) + '</div>';
+      }).join("") +
       '</div>' +
+      '<p class="center"><a href="citations.html">Full citations page, with notes on where each source is used →</a></p>' +
 
       '<div class="actions"><button class="btn" id="print">Print / Save as PDF</button> <button class="btn primary" id="again">Edit the Paper Again</button></div>' +
       '</section></article>';
@@ -462,7 +464,35 @@
     document.getElementById("print").onclick = function () { window.print(); };
   }
 
+  /* ======================================================================
+     SCREEN: CITATIONS (citations.html)
+     ====================================================================== */
+  function renderCitations() {
+    var C = D.citations;
+    var n = 0;
+    var html = '<article class="page">' + masthead("Sources & Citations") +
+      '<section class="citations">' +
+      '<p class="kicker">' + fmt(D.intro.title) + '</p>' +
+      '<h1 class="big-head">' + fmt(C.title) + '</h1>' +
+      '<p class="cite-intro">' + fmt(C.intro) + '</p>' +
+      C.sections.map(function (sec) {
+        return '<h3 class="section-rule">' + esc(sec.heading) + '</h3><ol class="cite-list" start="' + (n + 1) + '">' +
+          sec.items.map(function (it) {
+            n++;
+            return '<li><p class="cite">' + fmt(it.cite) +
+              (it.url ? ' <a href="' + esc(it.url) + '" target="_blank" rel="noopener">' + esc(it.url.replace(/^https?:\/\//, "").replace(/\/$/, "")) + '</a>' : '') +
+              '</p>' + (it.use ? '<p class="cite-use"><span>Used in:</span> ' + fmt(it.use) + '</p>' : '') + '</li>';
+          }).join("") + '</ol>';
+      }).join("") +
+      '<div class="actions"><button class="btn" id="print">Print / Save as PDF</button> <a class="btn primary" href="index.html">← Play the Game</a></div>' +
+      '</section></article>';
+    show(html);
+    document.title = C.title + " — " + D.intro.title;
+    document.getElementById("print").onclick = function () { window.print(); };
+  }
+
   /* ---------- Boot ---------- */
   state = newState();
-  renderTitle();
+  if (document.body.getAttribute("data-start") === "citations") renderCitations();
+  else renderTitle();
 })();
