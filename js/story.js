@@ -477,7 +477,6 @@ window.STORY = {
      ================================================================== */
   bigPicture: {
     title: "Two Stories, One Ending",
-    lede: "Will in Pittsburgh barely thought about Colfax. Henry in Louisiana felt the Panic only as falling cotton prices and a failed bank. But their stories are connected.",
     thesis: "The Panic of 1873 did not start the North’s retreat from Reconstruction, but it sped it up. Hard times turned Northern voters’ attention to their own survival, helped Democrats win the House in 1874, and made Republican leaders unwilling to keep protecting Black Southerners, ending in the Compromise of 1877.",
     causation: [
       "Depression pushed jobs, wages and money to the center of Northern politics.",
@@ -490,12 +489,6 @@ window.STORY = {
       "Racism was strong in the North too, and many Northerners believed stories that Black-led Southern governments were corrupt.",
       "The Supreme Court (*Cruikshank*, 1876) and armed groups like the White League weakened Reconstruction no matter what the economy did.",
       "Some historians argue that Northerners began to see Black Southerners asking for protection the same way they saw strikers asking for help: as people demanding special favors."
-    ],
-    perspectives: [
-      { who: "Northern workers", text: "Fought for jobs and wages. The South felt far away." },
-      { who: "Freedpeople", text: "Voted and organized at great risk, and lost the most when federal protection ended." },
-      { who: "Republicans", text: "Turned from Reconstruction toward business, “sound money” and sectional peace." },
-      { who: "Democrats & Redeemers", text: "Used hard times, scandal and violence to win back the House and the South." }
     ],
     couldChange: "Whether you survived, what you saved, and what you stood up for.",
     couldNotChange: "The depression, the Supreme Court, Northern racism, the 1874 election, or the deal of 1877. The end of Reconstruction had causes bigger than any one person.",

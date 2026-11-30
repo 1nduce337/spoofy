@@ -163,7 +163,6 @@ strong { color: #fff6e6; font-weight: 650; }
 .big { max-width: 920px; margin: 0 auto; padding: 64px 22px 72px; animation: rise .5s ease both; }
 .big .eyebrow { text-align: left; }
 .big-title { font-family: var(--serif); font-weight: 600; font-size: clamp(40px, 6vw, 64px); line-height: 1; margin: 0 0 14px; letter-spacing: -0.02em; }
-.big-lede { font-size: 19px; color: #d8ccba; max-width: 720px; }
 .thesis { margin: 30px 0; padding: 22px 26px; border-radius: var(--radius); background: linear-gradient(135deg, rgba(217, 180, 107, .16), rgba(217, 180, 107, .04)); border: 1px solid rgba(217, 180, 107, .35); }
 .thesis .label, .h-rule { display: block; font-size: 12px; text-transform: uppercase; letter-spacing: .2em; color: var(--gold); font-weight: 700; font-family: var(--sans); }
 .thesis p { font-family: var(--serif); font-size: clamp(19px, 2.2vw, 23px); line-height: 1.45; margin: 8px 0 0; }
@@ -177,10 +176,6 @@ strong { color: #fff6e6; font-weight: 650; }
 .could h2 { color: var(--good); }
 .couldnt h2 { color: var(--bad); }
 .h-rule { margin: 34px 0 12px; padding-bottom: 8px; border-bottom: 1px solid var(--line); }
-.persp-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
-.persp { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; }
-.persp h3 { margin: 0 0 4px; font-size: 15px; color: var(--gold); }
-.persp p { margin: 0; font-size: 14px; color: #cfc3b1; }
 .sources ol { padding-left: 20px; color: #dccfbd; }
 .sources li { margin-bottom: 6px; }
 .sources a { font-size: 14px; word-break: break-word; }
@@ -203,11 +198,9 @@ strong { color: #fff6e6; font-weight: 650; }
   .plate { height: 42vh; min-height: 240px; }
   .plate::after { background: linear-gradient(180deg, transparent 50%, rgba(0, 0, 0, .7)); }
   .panel { border-left: none; overflow: visible; padding: 20px 16px 40px; }
-  .persp-grid { grid-template-columns: 1fr 1fr; }
 }
 @media (max-width: 640px) {
   .char-grid, .two { grid-template-columns: 1fr; }
-  .persp-grid { grid-template-columns: 1fr; }
   .char-card .img-slot { height: 180px; }
   .title-screen { padding: 40px 16px; align-items: flex-start; }
   .big { padding: 40px 16px 56px; }

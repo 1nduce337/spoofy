@@ -255,18 +255,14 @@
       '<main class="big">' +
       '<p class="eyebrow">The big picture</p>' +
       '<h1 class="big-title">' + fmt(B.title) + '</h1>' +
-      '<p class="big-lede">' + fmt(B.lede) + '</p>' +
+      '<div class="two">' +
+      '<section class="card could"><h2>Your choices changed…</h2><p>' + fmt(B.couldChange) + '</p></section>' +
+      '<section class="card couldnt"><h2>…but not this</h2><p>' + fmt(B.couldNotChange) + '</p></section>' +
+      '</div>' +
       '<section class="thesis"><span class="label">Thesis</span><p>' + fmt(B.thesis) + '</p></section>' +
       '<div class="two">' +
       '<section class="card"><h2>Causation</h2><p class="hint">How the Panic pulled the North away</p>' + list(B.causation) + '</section>' +
       '<section class="card"><h2>Complexity</h2><p class="hint">Why the Panic isn’t the whole story</p>' + list(B.complexity) + '</section>' +
-      '</div>' +
-      '<section><h2 class="h-rule">Perspectives</h2><div class="persp-grid">' +
-      B.perspectives.map(function (p) { return '<div class="persp"><h3>' + esc(p.who) + '</h3><p>' + fmt(p.text) + '</p></div>'; }).join("") +
-      '</div></section>' +
-      '<div class="two">' +
-      '<section class="card could"><h2>Your choices changed…</h2><p>' + fmt(B.couldChange) + '</p></section>' +
-      '<section class="card couldnt"><h2>…but not this</h2><p>' + fmt(B.couldNotChange) + '</p></section>' +
       '</div>' +
       '<section class="sources"><h2 class="h-rule">Sources</h2><ol>' +
       B.sources.map(function (s) { return '<li>' + fmt(s.text) + (s.url ? ' <a href="' + esc(s.url) + '" target="_blank" rel="noopener">' + esc(s.url.replace(/^https?:\/\/(www\.)?/, "")) + '</a>' : '') + '</li>'; }).join("") +

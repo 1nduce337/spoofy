@@ -7,7 +7,7 @@ Play as one of two fictional people living through real events:
 - **Will Doyle**, a railroad brakeman in Pittsburgh: the bank panic, layoffs, Tompkins Square, the 1874 elections, and the Great Railroad Strike of 1877.
 - **Henry Lewis**, a freedman in Grant Parish, Louisiana: the Colfax Massacre, the Freedman’s Bank collapse, the White League, *U.S. v. Cruikshank*, and the troops leaving in 1877.
 
-Each scene has a picture, a few sentences, and 2–3 choices. Choices change your **money** and **health**, and some outcomes are random. Either story takes about 5 minutes. Both end on **The Big Picture**, which gives the thesis, causation, complexity, perspectives, and sources.
+Each scene has a picture, a few sentences, and 2–3 choices. Choices change your **money** and **health**, and some outcomes are random. Either story takes about 5 minutes. Both end on **The Big Picture**, which shows what your choices could and couldn’t change, then the thesis, causation, complexity, and sources.
 
 ## Running it
 
