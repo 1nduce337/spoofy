@@ -213,7 +213,7 @@
 
     var html =
       '<div class="stage theme-' + c.theme + '">' +
-      '<figure class="plate">' + imageSlot(scene.img, scene.caption, yearOf(scene.when)) +
+      '<figure class="plate">' + imageSlot(scene.img, scene.caption || scene.title, yearOf(scene.when)) +
       (scene.caption ? '<figcaption>' + fmt(scene.caption) + '</figcaption>' : '') + '</figure>' +
       '<section class="panel">' +
       '<header class="topbar"><div class="who"><span class="who-name">' + esc(c.name) + '</span><span class="who-role">' + esc(c.role) + '</span></div>' +

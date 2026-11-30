@@ -3,7 +3,7 @@
 Put each picture in the `images/` folder **with exactly this file name**. Until a picture is added, the game shows a placeholder that names the missing file, so you can always see which one goes where.
 
 - Any size works. About 1200–1600 px wide is plenty; files under ~500 KB keep the game fast.
-- To change a caption, edit `caption:` for that scene in `js/story.js`.
+- Scenes whose picture hasn’t been found yet have an empty caption (`caption: ""`) in `js/story.js`. When you add the picture, type its title and source between the quotes if you want a caption shown.
 - To use a different file name, change `img:` for that scene in `js/story.js`.
 - The title-screen background is set by `cover:` at the top of `js/story.js` (currently `panic-1873.jpg`).
 

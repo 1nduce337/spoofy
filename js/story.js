@@ -84,7 +84,7 @@ window.STORY = {
     "w-layoff": {
       chapter: 1, when: "Winter 1873–74", place: "Pittsburgh, Pennsylvania",
       title: "No More Building",
-      img: "rail-yard.jpg", caption: "A railroad yard in the 1870s",
+      img: "rail-yard.jpg", caption: "",
       text: [
         "With no money to borrow, the railroads stop building new lines. Mills slow down or close.",
         "Your foreman calls the men together: some will be let go, and everyone else takes a pay cut."
@@ -121,7 +121,7 @@ window.STORY = {
     "w-tramp": {
       chapter: 2, when: "1874", place: "On the rails",
       title: "Tramping",
-      img: "tramp.jpg", caption: "A “tramp” on the road, 1870s",
+      img: "tramp.jpg", caption: "",
       text: [
         "You ride freight cars from town to town. Everywhere it’s the same: *no help wanted*.",
         "Newspapers call jobless travelers like you “tramps,” and some towns arrest them on sight."
@@ -155,7 +155,7 @@ window.STORY = {
     "w-1875": {
       chapter: 3, when: "1875–1876", place: "Pittsburgh, Pennsylvania",
       title: "Hard Times Drag On",
-      img: "hard-times.jpg", caption: "Unemployed workers in the 1870s",
+      img: "hard-times.jpg", caption: "",
       text: [
         "The depression won’t end until 1879. The railroad cuts wages again.",
         "The papers are full of scandal: officials in President Grant’s government have been stealing whiskey taxes. Some of the men are whispering about forming a secret union."
@@ -223,7 +223,7 @@ window.STORY = {
     "w-troops": {
       chapter: 5, when: "Late July 1877", place: "Pittsburgh, Pennsylvania",
       title: "The Army Arrives",
-      img: "federal-troops-1877.jpg", caption: "Federal troops during the Great Strike, 1877",
+      img: "federal-troops-1877.jpg", caption: "",
       text: [
         "At the governors’ request, **President Rutherford B. Hayes** sends federal troops. By July 29, soldiers guard the rail yards and the trains run again.",
         "The strike is over. Many strikers are fired and blacklisted."
@@ -234,7 +234,7 @@ window.STORY = {
     "w-end": {
       chapter: 5, when: "Summer 1877", place: "Pittsburgh, Pennsylvania",
       title: "The Same Army",
-      img: "federal-troops-1877.jpg", caption: "Federal troops during the Great Strike, 1877",
+      img: "federal-troops-1877.jpg", caption: "",
       text: [
         "Three months earlier, President Hayes had ordered federal troops away from the statehouses of the South, ending Reconstruction.",
         "Now the army was guarding railroads in the North. Federal power hadn’t disappeared. It had changed direction.",
@@ -246,7 +246,7 @@ window.STORY = {
     "w-collapse": {
       chapter: 5, when: "The hard years", place: "Pittsburgh, Pennsylvania",
       title: "Worn Down",
-      img: "hard-times.jpg", caption: "Unemployed workers in the 1870s",
+      img: "hard-times.jpg", caption: "",
       text: [
         "Injury, hunger and cold catch up with you. You can’t afford a doctor, and there is no public help.",
         "Thousands of working families were broken by the depression of the 1870s."
@@ -261,7 +261,7 @@ window.STORY = {
     "f-start": {
       chapter: 1, when: "April 1873", place: "Grant Parish, Louisiana",
       title: "Two Governments",
-      img: "louisiana-farm.jpg", caption: "Cotton fields in Louisiana, 1870s",
+      img: "louisiana-farm.jpg", caption: "",
       text: [
         "Last fall’s election for governor was so disputed that Louisiana now has **two governments**, one Republican and one Democratic.",
         "In the town of Colfax, Black Republicans have gathered at the courthouse to protect the officials they voted for. Armed white men are gathering too."
@@ -292,7 +292,7 @@ window.STORY = {
     "f-colfax-home": {
       chapter: 1, when: "Easter Sunday, April 13, 1873", place: "Grant Parish, Louisiana",
       title: "Gunfire",
-      img: "cabin-night.jpg", caption: "A Louisiana cabin, 1870s",
+      img: "cabin-night.jpg", caption: "",
       text: [
         "From your cabin you hear gunfire all afternoon.",
         "That night, neighbors arrive with terrible news from Colfax."
@@ -323,7 +323,7 @@ window.STORY = {
     "f-panic": {
       chapter: 2, when: "Autumn 1873", place: "Grant Parish, Louisiana",
       title: "Bad News from the North",
-      img: "cotton.jpg", caption: "Picking cotton in the South, 1870s",
+      img: "cotton.jpg", caption: "",
       text: [
         "News travels down the river: a great bank in the North called Jay Cooke & Company has failed, and the whole country is sliding into a depression.",
         "Cotton prices fall. The landowner says your share of the crop is worth far less than last year."
@@ -345,7 +345,7 @@ window.STORY = {
     "f-bank": {
       chapter: 2, when: "June 1874", place: "New Orleans, Louisiana",
       title: "The Freedman’s Bank Closes",
-      img: "freedmans-bank.jpg", caption: "The Freedman’s Savings Bank",
+      img: "freedmans-bank.jpg", caption: "",
       text: [
         "The **Freedman’s Savings Bank** has shut its doors. Its managers had made risky loans, and the panic finished it off. Frederick Douglass, its president for only a few months, could not save it.",
         "More than 60,000 depositors, nearly all of them Black, lose money they had worked years to save."
@@ -380,7 +380,7 @@ window.STORY = {
     "f-1875": {
       chapter: 3, when: "1875", place: "Red River, Louisiana",
       title: "A New Law",
-      img: "steamboat.jpg", caption: "A Mississippi River steamboat, 1870s",
+      img: "steamboat.jpg", caption: "",
       text: [
         "Congress passes the **Civil Rights Act of 1875**, banning racial discrimination in inns, theaters and transportation.",
         "You need to take the steamboat to New Orleans. Will you test the new law?"
@@ -416,7 +416,7 @@ window.STORY = {
     "f-1877": {
       chapter: 5, when: "April 1877", place: "New Orleans, Louisiana",
       title: "The Troops Leave",
-      img: "statehouse.jpg", caption: "New Orleans, 1870s",
+      img: "statehouse.jpg", caption: "",
       text: [
         "The 1876 presidential election is disputed for months. Finally Republicans and Southern Democrats reach an understanding: **Rutherford B. Hayes** becomes president.",
         "In April, Hayes orders the federal troops guarding Louisiana’s statehouse back to their barracks. The Republican government collapses within days."
@@ -432,7 +432,7 @@ window.STORY = {
     "f-end-stay": {
       chapter: 5, when: "After 1877", place: "Grant Parish, Louisiana",
       title: "Redeemed",
-      img: "louisiana-farm.jpg", caption: "Cotton fields in Louisiana, 1870s",
+      img: "louisiana-farm.jpg", caption: "",
       text: [
         "You keep farming, but the men who attacked Colfax now run the parish, and no one in Washington is coming to help.",
         "Over the following decades, Black Southerners like you will lose the vote and face segregation laws. The rights promised in the 14th and 15th Amendments will not be enforced again until the civil rights movement of the 1950s and 1960s."
@@ -442,7 +442,7 @@ window.STORY = {
     "f-end-city": {
       chapter: 5, when: "After 1877", place: "New Orleans, Louisiana",
       title: "The City",
-      img: "statehouse.jpg", caption: "New Orleans, 1870s",
+      img: "statehouse.jpg", caption: "",
       text: [
         "In New Orleans you find work on the docks. The city is safer than the countryside, but the new Democratic government is already pushing Black officials out.",
         "Over the following decades, Black Southerners will lose the vote and face segregation laws. The rights promised in the 14th and 15th Amendments will not be enforced again until the civil rights movement of the 1950s and 1960s."
@@ -452,7 +452,7 @@ window.STORY = {
     "f-end-west": {
       chapter: 5, when: "After 1877", place: "Grant Parish, Louisiana",
       title: "Leaving",
-      img: "exodusters.jpg", caption: "Black families leaving the South, 1879",
+      img: "exodusters.jpg", caption: "",
       text: [
         "You aren’t alone. In 1879, thousands of Black Southerners, called **Exodusters**, will leave for Kansas looking for land and safety.",
         "For those who stay, the coming decades bring lost voting rights and segregation laws. The promises of Reconstruction will wait nearly a century."
@@ -463,7 +463,7 @@ window.STORY = {
     "f-collapse": {
       chapter: 5, when: "The violent years", place: "Grant Parish, Louisiana",
       title: "Your Story Ends Here",
-      img: "cabin-night.jpg", caption: "A Louisiana cabin, 1870s",
+      img: "cabin-night.jpg", caption: "",
       text: [
         "The violence of these years has taken too much from you.",
         "Henry is fictional, but many Black Southerners lost their lives defending their right to vote during Reconstruction. Federal protection, when it came at all, came too late."
