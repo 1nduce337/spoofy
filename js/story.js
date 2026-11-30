@@ -223,7 +223,7 @@ window.STORY = {
     "w-troops": {
       chapter: 5, when: "Late July 1877", place: "Pittsburgh, Pennsylvania",
       title: "The Army Arrives",
-      img: "federal-troops-1877.jpg", caption: "",
+      img: "federal-troops-1877.jpg", caption: "“General Huidekoper’s Division Guarding the Railroad Track above Kingston,” Pennsylvania, 1877",
       text: [
         "At the governors’ request, **President Rutherford B. Hayes** sends federal troops. By July 29, soldiers guard the rail yards and the trains run again.",
         "The strike is over. Many strikers are fired and blacklisted."
@@ -234,7 +234,7 @@ window.STORY = {
     "w-end": {
       chapter: 5, when: "Summer 1877", place: "Pittsburgh, Pennsylvania",
       title: "The Same Army",
-      img: "federal-troops-1877.jpg", caption: "",
+      img: "federal-troops-1877.jpg", caption: "“General Huidekoper’s Division Guarding the Railroad Track above Kingston,” Pennsylvania, 1877",
       text: [
         "Three months earlier, President Hayes had ordered federal troops away from the statehouses of the South, ending Reconstruction.",
         "Now the army was guarding railroads in the North. Federal power hadn’t disappeared. It had changed direction.",
@@ -345,7 +345,7 @@ window.STORY = {
     "f-bank": {
       chapter: 2, when: "June 1874", place: "New Orleans, Louisiana",
       title: "The Freedman’s Bank Closes",
-      img: "freedmans-bank.jpg", caption: "",
+      img: "freedmans-bank.jpg", caption: "Thomas Nast, “Waiting,” 1879",
       text: [
         "The **Freedman’s Savings Bank** has shut its doors. Its managers had made risky loans, and the panic finished it off. Frederick Douglass, its president for only a few months, could not save it.",
         "More than 60,000 depositors, nearly all of them Black, lose money they had worked years to save."
