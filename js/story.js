@@ -380,7 +380,7 @@ window.STORY = {
     "f-1875": {
       chapter: 3, when: "1875", place: "Red River, Louisiana",
       title: "A New Law",
-      img: "new-orleans.jpg", caption: "",
+      img: "new-orleans.jpg", caption: "Hippolyte Sebron, “Giant Steamboats at the Levee in New Orleans,” 1853",
       text: [
         "Congress passes the **Civil Rights Act of 1875**, banning racial discrimination in inns, theaters and transportation.",
         "You need to take the steamboat to New Orleans. Will you test the new law?"
@@ -416,7 +416,7 @@ window.STORY = {
     "f-1877": {
       chapter: 5, when: "April 1877", place: "New Orleans, Louisiana",
       title: "The Troops Leave",
-      img: "new-orleans.jpg", caption: "",
+      img: "new-orleans.jpg", caption: "Hippolyte Sebron, “Giant Steamboats at the Levee in New Orleans,” 1853",
       text: [
         "The 1876 presidential election is disputed for months. Finally Republicans and Southern Democrats reach an understanding: **Rutherford B. Hayes** becomes president.",
         "In April, Hayes orders the federal troops guarding Louisiana’s statehouse back to their barracks. The Republican government collapses within days."
@@ -442,7 +442,7 @@ window.STORY = {
     "f-end-city": {
       chapter: 5, when: "After 1877", place: "New Orleans, Louisiana",
       title: "The City",
-      img: "new-orleans.jpg", caption: "",
+      img: "new-orleans.jpg", caption: "Hippolyte Sebron, “Giant Steamboats at the Levee in New Orleans,” 1853",
       text: [
         "In New Orleans you find work on the docks. The city is safer than the countryside, but the new Democratic government is already pushing Black officials out.",
         "Over the following decades, Black Southerners will lose the vote and face segregation laws. The rights promised in the 14th and 15th Amendments will not be enforced again until the civil rights movement of the 1950s and 1960s."

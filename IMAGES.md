@@ -6,7 +6,7 @@ Put each picture in the `images/` folder **with exactly this file name**. Until 
 - Some pictures are reused in several scenes (listed below). To give a scene its own picture, change its `img:` in `js/story.js`.
 - Scenes without a found picture have an empty caption (`caption: ""`) in `js/story.js`. Type a title and source between the quotes if you want one shown.
 
-## In the game (12)
+## In the game (all 14)
 
 | File | Used in | Picture |
 |---|---|---|
@@ -22,12 +22,9 @@ Put each picture in the `images/` folder **with exactly this file name**. Until 
 | `freedmans-bank.jpg` | Henry: The Freedman’s Bank Closes | Thomas Nast, “Waiting,” 1879 |
 | `vote-1876.jpg` | Henry: The Court Decides | “Of Course He Wants to Vote the Democratic Ticket,” *Harper’s Weekly*, 1876 |
 | `exodusters.jpg` | Henry: Leaving | Photo of Black families camped on a levee |
+| `louisiana-farm.jpg` | Henry’s title card; Two Governments; Gunfire; Bad News from the North; Redeemed; Your Story Ends Here | Photo of a farmhouse with a horse and buggy (small, 474 px) |
+| `new-orleans.jpg` | Henry: A New Law; The Troops Leave; The City | Hippolyte Sebron, “Giant Steamboats at the Levee in New Orleans,” 1853 (painting) |
 
-## Still needed (2)
-
-| File | Used in | What to look for |
-|---|---|---|
-| `louisiana-farm.jpg` | Henry’s title card; Two Governments; Gunfire; Bad News from the North; Redeemed; Your Story Ends Here | Black farmers or cotton pickers in a Southern field, 1870s. **Used 6 times.** |
-| `new-orleans.jpg` | Henry: A New Law; The Troops Leave; The City | The New Orleans levee with steamboats, 1870s |
+To swap any picture for a better one, save it over the old file with the same name.
 
 Good free places to look: [Wikimedia Commons](https://commons.wikimedia.org) and the [Library of Congress](https://www.loc.gov/pictures/). Searching “Harper’s Weekly 1877” or “Frank Leslie’s 1874” finds lots of engravings from these years.
