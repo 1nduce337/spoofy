@@ -33,7 +33,7 @@ window.STORY = {
       name: "Will Doyle",
       role: "Railroad brakeman · Pittsburgh, Pennsylvania",
       blurb: "Irish-born, 31, with a wife and two children. Steady work on the railroad, until September 1873.",
-      portrait: "worker-portrait.jpg",
+      portrait: "tompkins-square.jpg",
       start: "w-start",
       collapse: "w-collapse",
       theme: "worker",
@@ -44,7 +44,7 @@ window.STORY = {
       name: "Henry Lewis",
       role: "Farmer · Grant Parish, Louisiana",
       blurb: "Born enslaved, 35, farming rented land with his wife and three children. He has voted in every election since 1868.",
-      portrait: "freedman-portrait.jpg",
+      portrait: "louisiana-farm.jpg",
       start: "f-start",
       collapse: "f-collapse",
       theme: "freedman",
@@ -121,7 +121,7 @@ window.STORY = {
     "w-tramp": {
       chapter: 2, when: "1874", place: "On the rails",
       title: "Tramping",
-      img: "tramp.jpg", caption: "",
+      img: "rail-yard.jpg", caption: "",
       text: [
         "You ride freight cars from town to town. Everywhere it’s the same: *no help wanted*.",
         "Newspapers call jobless travelers like you “tramps,” and some towns arrest them on sight."
@@ -292,7 +292,7 @@ window.STORY = {
     "f-colfax-home": {
       chapter: 1, when: "Easter Sunday, April 13, 1873", place: "Grant Parish, Louisiana",
       title: "Gunfire",
-      img: "cabin-night.jpg", caption: "",
+      img: "louisiana-farm.jpg", caption: "",
       text: [
         "From your cabin you hear gunfire all afternoon.",
         "That night, neighbors arrive with terrible news from Colfax."
@@ -323,7 +323,7 @@ window.STORY = {
     "f-panic": {
       chapter: 2, when: "Autumn 1873", place: "Grant Parish, Louisiana",
       title: "Bad News from the North",
-      img: "cotton.jpg", caption: "",
+      img: "louisiana-farm.jpg", caption: "",
       text: [
         "News travels down the river: a great bank in the North called Jay Cooke & Company has failed, and the whole country is sliding into a depression.",
         "Cotton prices fall. The landowner says your share of the crop is worth far less than last year."
@@ -380,7 +380,7 @@ window.STORY = {
     "f-1875": {
       chapter: 3, when: "1875", place: "Red River, Louisiana",
       title: "A New Law",
-      img: "steamboat.jpg", caption: "",
+      img: "new-orleans.jpg", caption: "",
       text: [
         "Congress passes the **Civil Rights Act of 1875**, banning racial discrimination in inns, theaters and transportation.",
         "You need to take the steamboat to New Orleans. Will you test the new law?"
@@ -416,7 +416,7 @@ window.STORY = {
     "f-1877": {
       chapter: 5, when: "April 1877", place: "New Orleans, Louisiana",
       title: "The Troops Leave",
-      img: "statehouse.jpg", caption: "",
+      img: "new-orleans.jpg", caption: "",
       text: [
         "The 1876 presidential election is disputed for months. Finally Republicans and Southern Democrats reach an understanding: **Rutherford B. Hayes** becomes president.",
         "In April, Hayes orders the federal troops guarding Louisiana’s statehouse back to their barracks. The Republican government collapses within days."
@@ -442,7 +442,7 @@ window.STORY = {
     "f-end-city": {
       chapter: 5, when: "After 1877", place: "New Orleans, Louisiana",
       title: "The City",
-      img: "statehouse.jpg", caption: "",
+      img: "new-orleans.jpg", caption: "",
       text: [
         "In New Orleans you find work on the docks. The city is safer than the countryside, but the new Democratic government is already pushing Black officials out.",
         "Over the following decades, Black Southerners will lose the vote and face segregation laws. The rights promised in the 14th and 15th Amendments will not be enforced again until the civil rights movement of the 1950s and 1960s."
@@ -463,7 +463,7 @@ window.STORY = {
     "f-collapse": {
       chapter: 5, when: "The violent years", place: "Grant Parish, Louisiana",
       title: "Your Story Ends Here",
-      img: "cabin-night.jpg", caption: "",
+      img: "louisiana-farm.jpg", caption: "",
       text: [
         "The violence of these years has taken too much from you.",
         "Henry is fictional, but many Black Southerners lost their lives defending their right to vote during Reconstruction. Federal protection, when it came at all, came too late."
